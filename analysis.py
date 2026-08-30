@@ -1,11 +1,6 @@
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
-df = pd.read_csv("dataset/train_and_test2.csv")
-print(df.head())
-import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
 
 ######### PANDAS ########
 df = pd.read_csv("dataset/train_and_test2.csv")
